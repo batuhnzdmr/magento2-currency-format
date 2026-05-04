@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Directory\Model\Currency">
+        <plugin name="batuhnzdmr_currency_format_txt" type="Batuhnzdmr\CurrencyFormat\Plugin\CurrencyPlugin" />
+    </type>
+    <type name="Magento\Framework\Locale\Format">
+        <plugin name="batuhnzdmr_locale_format_price" type="Batuhnzdmr\CurrencyFormat\Plugin\LocaleFormatPlugin" />
+    </type>
+</config>
